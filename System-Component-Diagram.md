@@ -1,1 +1,1 @@
-![Component Diagram](http://www.plantuml.com/plantuml/proxy?src=https://github.com/Plan-B-PO/docs/blob/master/components/components.puml)
+![Component Diagram](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/Plan-B-PO/docs/master/components/components.puml)
