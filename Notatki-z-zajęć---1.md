@@ -3,8 +3,8 @@
 |UC Name|Iteration|Scrum Mark|Notes|
 |-------|---------|----------|-----|
 |Show Comp. Cockpit||4|Wyświetla prowadzone obliczenia|
-|Interact with CT|
-|Abort CT|
+|Interact with CT||13|Podanie parametrów przy starcie do aplikacji, która ma logikę.|
+|Abort CT||4||
 |Activate CT|
 |Browse App. Store|
 |Create CT|
