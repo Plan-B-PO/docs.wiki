@@ -1,8 +1,8 @@
 # Scrum Poker
 
-|UC Name|Iteration|Scrum Mark|
-|-------|---------|----------|
-|Show Comp. Cockpit|
+|UC Name|Iteration|Scrum Mark|Notes|
+|-------|---------|----------|-----|
+|Show Comp. Cockpit||4|Wyświetla prowadzone obliczenia|
 |Interact with CT|
 |Abort CT|
 |Activate CT|
