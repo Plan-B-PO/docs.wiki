@@ -1,3 +1,18 @@
+# Na następne zajęcia
+
+## Architekci
+
+- Model danych dla iteracji
+- Dopracowanie architektury (szczególnie o interfejsy)
+
+## Deweloperzy
+
+- Scenariusze dla przydzielonych UC (jakie w środku będą części, jak one będą rozmawiać, w oparciu o interfejsy).
+
+## 
+
+- Ustalić 1. iterację
+
 # Scrum Poker
 
 |UC Name|Iteration|Scrum Mark|Notes|
