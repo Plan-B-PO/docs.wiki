@@ -1,0 +1,1 @@
+![Data Model](https://github.com/Plan-B-PO/docs/blob/master/model/entities.svg)
