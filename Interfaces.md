@@ -1,5 +1,5 @@
 Architektura zakłada komunikację między usługami opartą o zapytania REST. Istenieją jednak jeden przypadek w którym komunikacja przebiega w inny sposób.
 
 # Machines ZK
-Interfejs wewnętrzny komponentu `Machine Manager` został oparty o `Zookeepera`. `Machines` udostępnia strukturę w której przechowuje aktualnie zarejestrowane maszyny. Dzięki temu `Computations` może łatwo znaleźć odpowiednią maszynę, a także nasłuchiwać na zmiany i dowiedzieć się np. o usunieciu 
+Interfejs wewnętrzny komponentu `Machine Manager` został oparty o `Zookeepera`. `Machines` udostępnia strukturę w której przechowuje aktualnie zarejestrowane maszyny. Dzięki temu `Computations` może łatwo znaleźć odpowiednią maszynę, a także nasłuchiwać na zmiany i dowiedzieć się np. o jej usunieciu . 
 Główną zaletą tego rozwiązania jest dodanie dodatkowej warstwy abstrakcji do `Machine Managera`, wydzielając całe zażądzanie maszynami. Moduł `Computations` może teraz skupić się wyłączenie na swoim zadaniu, mając do dostępu pełną listę dostępnych maszyn oraz dokładne informacje co się z nimi dzieje.
