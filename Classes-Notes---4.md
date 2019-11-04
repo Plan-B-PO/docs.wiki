@@ -10,3 +10,4 @@
 
 ### Deweloperzy
 
+- Łączą moduły. Przygotowują się na testy.
