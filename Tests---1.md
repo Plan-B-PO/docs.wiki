@@ -1,4 +1,4 @@
-|Test Id|UC id|UC Name|Team|Test scenario|
+|Test Id|UC Id|UC Name|Team|Test scenario|
 |-------|-----|-------|----|-------------|
 |T1|UC8  |Show owned CN list  |D3     |[LINK](https://plan-b-po.github.io/docs/test_scenarios/UC8_Show%20owned%20CN%20list)|
 |T2|UC7  |Create a new CN     |D3     |[LINK](https://plan-b-po.github.io/docs/test_scenarios/UC7_create_new_CN)|
