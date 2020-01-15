@@ -2,4 +2,4 @@
 |-------|-------|---------------------|---------------|
 | T4    |UC4    |Activate CT          |[LINK](https://plan-b-po.github.io/docs/test_scenarios/T4_Activate_CT)|
 | T5    |UC5    |Abort CT             |[LINK](https://plan-b-po.github.io/docs/test_scenarios/T5_Abort_CT)|
-| T10   | UC12  | Show owned CN det.  |[LINK](https://plan-b-po.github.io/docs/test_scenarios/T10_Show_Owned_CN_Details)|
+| T11   | UC13  | Show all CN det.    ||
