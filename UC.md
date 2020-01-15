@@ -2,8 +2,8 @@
 | ----- | ------------------  | --------- |
 | UC1   | Show Comp. Cockpit  | 2         |
 | UC2   | Interact with CT    |           |
-| UC3   | Abort CT            | 1         |
-| UC4   | Activate CT         | 1         |
+| UC3   | Abort CT            | 1, 3      |
+| UC4   | Activate CT         | 1, 2, 3   |
 | UC5   | Browse CApp. Store  |           |
 | UC6   | Create CT           | 1         |
 | UC7   | Create a new CN     | 1         |
@@ -12,3 +12,4 @@
 | UC10  | Show CT Details     | 2         |
 | UC11  | Submit a CN         | 2         |
 | UC12  | Show owned CN det.  | 2         |
+| UC13  | Show all CN det.    | 3         |
